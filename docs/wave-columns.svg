@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+  <title id="title">Animation de colonnes violettes</title>
+  <defs>
+    <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4a5ff"/>
+      <stop offset="1" stop-color="#7950e8"/>
+    </linearGradient>
+    <style>
+      @keyframes wave {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+      }
+      .bar { animation: wave 1.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="360" height="150" rx="18" fill="#101827" stroke="#573a66" stroke-width="2"/>
+  <g fill="url(#violet)">
+    <rect class="bar" x="48" y="52" width="34" height="62" rx="12" style="animation-delay: 0s"/>
+    <rect class="bar" x="103" y="37" width="34" height="77" rx="12" style="animation-delay: .12s"/>
+    <rect class="bar" x="158" y="24" width="34" height="90" rx="12" style="animation-delay: .24s"/>
+    <rect class="bar" x="213" y="37" width="34" height="77" rx="12" style="animation-delay: .36s"/>
+    <rect class="bar" x="268" y="52" width="34" height="62" rx="12" style="animation-delay: .48s"/>
+  </g>
+</svg>
